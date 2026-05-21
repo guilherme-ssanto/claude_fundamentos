@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jogo da Cobra</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="wrapper">
+    <div id="gameArea">
+      <div id="hud">
+        <span id="scoreDisplay">Pontos: 0</span>
+        <span id="levelDisplay">Nível: 1</span>
+      </div>
+      <canvas id="gameCanvas" width="400" height="400"></canvas>
+    </div>
+
+    <aside id="leaderboard">
+      <h2>Recordes</h2>
+      <ol id="scoreList"></ol>
+    </aside>
+  </div>
+
+  <div id="nameModal" class="hidden">
+    <div class="modal-box">
+      <p>Novo recorde! Digite seu nome:</p>
+      <input id="playerName" maxlength="3" placeholder="AAA" autocomplete="off">
+      <button id="submitName">Salvar</button>
+    </div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
